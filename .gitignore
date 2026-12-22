@@ -47,3 +47,5 @@ docker-compose.override.yml
 /appdata/nginx.conf.sample
 /appdata/package.json.sample
 /appdata/php.ini.sample
+/appdata/auth.json
+/env/*.env

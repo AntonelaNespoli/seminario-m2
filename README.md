@@ -89,7 +89,7 @@ alias magento="docker-compose exec phpfpm ./bin/magento"
 
 # Instalar Magento
 ```bash
-magento setup:install --db-name=magento --base-url=http://seminario-m2.localhost/ --admin-user=tudai --admin-password=magento2 --admin-email=fcapua@summasolutions.net --admin-firstname=Facundo --admin-lastname=Capua --use-sample-data --db-password=root
+magento setup:install --db-name=magento --base-url=http://seminario-m2.localhost/ --admin-user=tudai --admin-password="$ADMIN_PASSWORD" --admin-email=admin@example.invalid --admin-firstname=Facundo --admin-lastname=Capua --use-sample-data --db-password="$LOCAL_PASSWORD"
 ```
 
 Para más información ver documentación de [Magento 2 Docker Composer](https://github.com/mageinferno/magento2-docker-compose)
